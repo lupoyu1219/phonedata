@@ -144,3 +144,20 @@ Ruby: https://github.com/forwaard/phonedata
 加作者微信
 
 ![wx.jpg](https://ucc.alicdn.com/pic/developer-ecology/f41fd688affb41fc8853c4f99abd3d45.jpg)
+
+### C# Windows Forms 範例
+
+新增 `csharp-winforms/` 範例，支援：
+
+- 輸入手機號碼查詢省市、郵編、區號、運營商
+- 顯示是否為「虛擬運營商」號段（卡類型包含「虛擬運營商」）
+
+使用方式：
+
+```bash
+cd csharp-winforms
+# 建議先將根目錄 phone.dat 複製到執行目錄，或直接從專案根目錄執行
+# dotnet build 需要 Windows Targeting Pack
+```
+
+啟動後輸入手機號碼（7~11 位）並按 Enter 或「查詢」即可。
